@@ -1,0 +1,6 @@
+@inmem_HostAddress = http://localhost:5079
+
+GET {{inmem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
